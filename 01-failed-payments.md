@@ -2,6 +2,7 @@
 
 ## 1. Initial Triage & Customer Communication
 **Goal:** Acknowledge the customer quickly and set expectations.
+
 **Customer Reply Template:** 
 > "Hi [Name], I'm sorry to hear your payment didn't go through. I'm looking into your account right now to see what happened on our end. I'll get back to you shortly with the next steps."
 
