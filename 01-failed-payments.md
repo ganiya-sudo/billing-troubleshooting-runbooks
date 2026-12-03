@@ -4,7 +4,7 @@
 **Goal:** Acknowledge the customer quickly and set expectations.
 
 **Customer Reply Template:** 
-> "Hi [Name], I'm sorry to hear your payment didn't go through. I'm looking into your account right now to see what happened on our end. I'll get back to you shortly with the next steps."
+> "Hi [Name], I'm sorry to hear your payment didn't go through. I'm looking into your account right now to see what happened on our end. I'll get back to you in the next 2 hours with the next steps."
 
 ## 2. Investigation Checklist
 When investigating a failed payment, check the following systems in order:
