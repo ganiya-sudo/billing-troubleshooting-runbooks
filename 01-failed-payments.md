@@ -4,7 +4,7 @@
 **Goal:** Acknowledge the customer quickly and set expectations.
 
 **Customer Reply Template:** 
-> "Hi [Name], I'm sorry to hear your payment didn't go through. I'm looking into your account right now to see what happened on our end. I'll get back to you in the next 2 hours with the next steps."
+> Hi [Name], I understand you're concerned about your payment failing. I've pulled up your account and am checking the payment logs now to see exactly what happened on our end. Your data is safe, and I will follow up with you within [X hours] with a clear explanation and next steps.
 
 ## 2. Investigation Checklist
 When investigating a failed payment, check the following systems in order:
@@ -14,7 +14,7 @@ When investigating a failed payment, check the following systems in order:
     *   Did the processor actually reject the charge, or is it stuck in a `Pending` state?
     *   What is the specific decline code? (e.g., `insufficient_funds`, `card_declined`, `authentication_required`).
 3.  **Account Payment Method:** Is the card on file expired? Did the customer recently update their billing portal but the system hasn't synced?
-4.  **Webhook/System Logs:** Did our billing system receive the failure webhook from the processor? (If the processor shows a failure, but our system still shows "Pending," this is a bug to escalate to Engineering).
+4.  **Webhook/System Logs:** Did our billing system receive the failure webhook from the processor? (If the processor shows a failure, but our system still shows "Pending," this is a bug to escalate to Engineering.
 
 ## 3. Resolution Actions
 *   **Customer Error (e.g., insufficient funds):** Send a polite email explaining the decline reason and link them to the billing portal to update their payment method.
