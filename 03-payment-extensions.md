@@ -3,13 +3,13 @@
 ## 1. Initial Triage & Customer Communication
 **Goal:** Evaluate the request against company policy and assist the customer without compromising cash flow.
 **Customer Reply Template:** 
-> "Hi [Name], thank you for reaching out. I understand you need a bit more time to process this payment. Let me check your account details and our current policies to see what we can do."
+> Hi [Name], thank you for reaching out. I understand you need a bit more time to process this payment. Let me check your account details and our current policies to see what we can do.
 
 ## 2. Investigation Checklist
 When a customer requests an extension:
 
 1.  **Account Standing:** Is this a long-term, high-value customer in good standing, or is this a chronic late payer? (Check invoice history).
-2.  **Policy Check:** What is the company policy on extensions? (e.g., Are extensions only allowed for annual plans? Is there a maximum of 7 days?)
+2.  **Policy Check:** What is the company policy on extensions? (e.g., Are extensions only allowed for annual plans? Is there a maximum of 7 days? Or no extension at all?)
 3.  **Current Due Date & Dunning Status:** Has the dunning process already started? Will pausing the dunning sequence require manual intervention in the billing system?
 4.  **Approval Limits:** Does a Support Agent have the authority to grant the extension, or does it require Manager/Finance approval?
 
